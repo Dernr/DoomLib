@@ -1,0 +1,31 @@
+STRINGS = {
+    "RU": {
+        "start": "СТАРТ", "stop": "ЗАКРЫТЬ", "library": "БИБЛИОТЕКА", "design_by": "ДИЗАЙН: DERNER | КОДЕР: GOOGLE GEMINI",
+        "about_title": "ИНФОРМАЦИЯ О ПРОЕКТЕ", "btn_donate": "ПОДДЕРЖАТЬ АВТОРА (DONATE)", "btn_gemini_guide": "ВИДЕО-ГАЙД ПО GEMINI",
+        "lang_label": "ЯЗЫК / LANGUAGE:", "res_label": "РАЗРЕШЕНИЕ:", "btn_save": "СОХРАНИТЬ", "btn_cancel": "ОТМЕНА", "settings_title": "НАСТРОЙКИ",
+        "menu_create": "Создать сборку", "menu_delete": "Удалить сборку", "input_title": "Новая сборка", "input_label": "Название:",
+        "term_placeholder": "введите help для команд лаунчера (или _help для команд ОС)",
+        "term_help": "КОМАНДЫ: ls (сборки), run [имя] (запуск), cls (очистка), exit (выход), _[cmd] (Windows)",
+        "btn_export": "ЭКСПОРТ В .DOOLIB", "msg_dev": "ДАННАЯ ФУНКЦИЯ НАХОДИТСЯ В РАЗРАБОТКЕ",
+        "slogan": "ПРОФЕССИОНАЛЬНЫЙ ТЕРМИНАЛ МОДОВ DOOM", "del_mod_ask": "Удалить этот файл?",
+        "auto_setup_title": "УМНАЯ НАСТРОЙКА", "auto_setup_wad": "Нашел {} в Загрузках! Переместил в систему.",
+        "auto_setup_engine": "Нашел GZDoom в Загрузках! Распаковал в ядро."
+    },
+    "EN": {
+        "start": "START", "stop": "CLOSE", "library": "LIBRARY", "design_by": "DESIGN: DERNER | CODER: GOOGLE GEMINI",
+        "about_title": "PROJECT INFORMATION", "btn_donate": "SUPPORT AUTHOR (DONATE)", "btn_gemini_guide": "GEMINI VIDEO GUIDE",
+        "lang_label": "LANGUAGE:", "res_label": "RESOLUTION:", "btn_save": "SAVE", "btn_cancel": "CANCEL", "settings_title": "SETTINGS",
+        "menu_create": "Create Collection", "menu_delete": "Delete Collection", "input_title": "New Collection", "input_label": "Name:",
+        "term_placeholder": "type help for launcher commands (or _help for OS commands)",
+        "term_help": "COMMANDS: ls (list), run [name] (start), cls (clear), exit (close), _[cmd] (Windows)",
+        "btn_export": "EXPORT TO .DOOLIB", "msg_dev": "THIS FEATURE IS UNDER DEVELOPMENT",
+        "slogan": "PROFESSIONAL DOOM MOD TERMINAL", "del_mod_ask": "Delete this file?",
+        "auto_setup_title": "SMART SETUP", "auto_setup_wad": "Found {} in Downloads! Moved to system.",
+        "auto_setup_engine": "Found GZDoom in Downloads! Extracted to core."
+    },
+    "ZH": { "start": "开始", "stop": "关闭", "library": "库", "design_by": "设计: DERNER | 编码: GEMINI", "about_title": "项目信息", "btn_donate": "支持作者 (DONATE)", "btn_gemini_guide": "视频指南", "lang_label": "语言:", "res_label": "分辨率:", "btn_save": "保存", "btn_cancel": "取消", "settings_title": "设置", "menu_create": "创建集合", "menu_delete": "删除集合", "input_title": "新集合", "input_label": "名称:", "term_placeholder": "输入 help 获取帮助", "term_help": "命令: ls, run, cls, exit", "btn_export": "导出 .DOOLIB", "msg_dev": "开发中", "slogan": "专业 DOOM 模组终端", "del_mod_ask": "删除此文件？", "auto_setup_title": "智能设置", "auto_setup_wad": "在下载中找到 {}！已移动。", "auto_setup_engine": "找到 GZDoom！已解压。" },
+    "JP": { "start": "開始", "stop": "終了", "library": "ライブラリ", "design_by": "デザイン: DERNER | コード: GEMINI", "about_title": "プロジェクト情報", "btn_donate": "寄付 (DONATE)", "btn_gemini_guide": "ビデオガイド", "lang_label": "言語:", "res_label": "解像度:", "btn_save": "保存", "btn_cancel": "キャンセル", "settings_title": "設定", "menu_create": "コレクション作成", "menu_delete": "削除", "input_title": "新規作成", "input_label": "名前:", "term_placeholder": "コマンドを入力してください", "term_help": "コマンド: ls, run, cls, exit", "btn_export": "出力 .DOOLIB", "msg_dev": "開発中", "slogan": "プロフェッショナル DOOM MOD ターミナル", "del_mod_ask": "このファイルを削除しますか？", "auto_setup_title": "スマート設定", "auto_setup_wad": "ダウンロードで {} を見つけました！", "auto_setup_engine": "GZDoom を見つけました！解凍しました。" },
+    "ES": { "start": "INICIAR", "stop": "CERRAR", "library": "BIBLIOTECA", "design_by": "DISEÑO: DERNER | CÓDIGO: GEMINI", "about_title": "INFORMACIÓN", "btn_donate": "APOYAR AL AUTOR", "btn_gemini_guide": "GUÍA DE VIDEO", "lang_label": "IDIOMA:", "res_label": "RESOLUCIÓN:", "btn_save": "GUARDAR", "btn_cancel": "CANCELAR", "settings_title": "AJUSTES", "menu_create": "Crear colección", "menu_delete": "Eliminar", "input_title": "Nueva", "input_label": "Nombre:", "term_placeholder": "ayuda: escribe help", "term_help": "COMANDOS: ls, run, cls, exit", "btn_export": "EXPORTAR .DOOLIB", "msg_dev": "EN DESARROLLО", "slogan": "TERMINAL PROFESIONAL DE MODS DE DOOM", "del_mod_ask": "¿Eliminar este archivo?", "auto_setup_title": "CONFIGURACIÓN", "auto_setup_wad": "¡Se encontró {}!", "auto_setup_engine": "¡GZDoom encontrado!" },
+    "FR": { "start": "LANCER", "stop": "QUITTER", "library": "BIBLIOTHÈQUE", "design_by": "DESIGN: DERNER | CODE: GEMINI", "about_title": "INFORMATIONS", "btn_donate": "FAIRE UN DON", "btn_gemini_guide": "GUIDE VIDÉO", "lang_label": "LANGUE:", "res_label": "RÉSOLUTION:", "btn_save": "SAUVEGARDER", "btn_cancel": "ANNULER", "settings_title": "RÉGLAGES", "menu_create": "Créer", "menu_delete": "Supprimer", "input_title": "Nouveau", "input_label": "Nom:", "term_placeholder": "tapez help pour l'aide", "term_help": "COMMANDES: ls, run, cls, exit", "btn_export": "EXPORTER .DOOLIB", "msg_dev": "EN DÉVELOPPEMENT", "slogan": "TERMINAL DE MODS DOOM PROFESSIONNEL", "del_mod_ask": "Supprimer ce fichier ?", "auto_setup_title": "INSTALLATION AUTOMATIQUE", "auto_setup_wad": "{} trouvé !", "auto_setup_engine": "GZDoom trouvé !" },
+    "PT": { "start": "INICIAR", "stop": "PARAR", "library": "BIBLIOTECA", "design_by": "DESIGN: DERNER | CÓDIGO: GEMINI", "about_title": "INFORMAÇÕES", "btn_donate": "APOIAR AUTOR", "btn_gemini_guide": "GUIA EM ВІDEO", "lang_label": "IDIOMA:", "res_label": "RESOLUÇÃO:", "btn_save": "SALVAR", "btn_cancel": "CANCELAR", "settings_title": "AJUSTES", "menu_create": "Создать Coleção", "menu_delete": "Excluir", "input_title": "Nova", "input_label": "Nome:", "term_placeholder": "digite help para ajuda", "term_help": "COMANDOS: ls, run, cls, exit", "btn_export": "EXPORTAR .DOOLIB", "msg_dev": "EM DESENVOLVIMENTO", "slogan": "TERMINAL PROFISSIONAL DE MODS DOOM", "del_mod_ask": "Excluir este arquivo?", "auto_setup_title": "CONFIGURAÇÃO", "auto_setup_wad": "{} encontrado!", "auto_setup_engine": "GZDoom encontrado!" }
+}
